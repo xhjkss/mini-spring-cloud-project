@@ -25,5 +25,6 @@
         <module>mini-spring-cloud-client</module>
         <module>mini-spring-cloud-loadbalancer</module>
         <module>mini-spring-cloud-openfeign</module>
+        <module>mini-spring-cloud-gateway-netflix-zuul</module>
     </modules>
 </project>

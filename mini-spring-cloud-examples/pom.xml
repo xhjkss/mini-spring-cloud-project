@@ -27,5 +27,6 @@
         <module>mini-spring-cloud-webserver</module>
         <module>mini-spring-cloud-provider</module>
         <module>mini-spring-cloud-consumer</module>
+        <module>mini-spring-cloud-gatewayserver</module>
     </modules>
 </project>
