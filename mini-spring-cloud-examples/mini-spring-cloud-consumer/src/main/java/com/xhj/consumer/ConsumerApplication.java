@@ -64,6 +64,11 @@ public class ConsumerApplication {
         @Autowired
         private RestTemplate loadBalancedRestTemplate;
 
+        /**
+         * TODO:该成员变量由FeignClientFactoryBean#getObject()方法获取，通过工厂bean创建对应对象
+         *
+         * @see com.xhj.openfeign.FeignClientFactoryBean
+         */
         @Autowired
         private EchoService echoService;
 

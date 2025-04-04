@@ -82,11 +82,12 @@
             <artifactId>feign-core</artifactId>
         </dependency>
 
-        <dependency>
-            <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-starter-feign</artifactId>
-            <version>1.4.7.RELEASE</version>
-            <scope>test</scope>
-        </dependency>
+        <!-- 这里需要把spring cloud包装过的openfeign依赖排除，否则消费者启动时无法获取对应FeignClient实现类，无法完成依赖注入DI -->
+<!--        <dependency>-->
+<!--            <groupId>org.springframework.cloud</groupId>-->
+<!--            <artifactId>spring-cloud-starter-feign</artifactId>-->
+<!--            <version>1.4.7.RELEASE</version>-->
+<!--            <scope>test</scope>-->
+<!--        </dependency>-->
     </dependencies>
 </project>
