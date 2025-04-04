@@ -15,9 +15,18 @@ import java.util.Objects;
  *                   3.Specification需要与与NamedContextFactory搭配使用
  */
 public class RibbonClientSpecification implements NamedContextFactory.Specification {
-    // 子容器的唯一标识（如微服务名称），用于区分不同上下文
+    /**
+     * 子容器的唯一标识（如微服务名称），用于区分不同上下文
+     * TODO:该成员变量由RibbonClientConfigurationRegistrar处理后进行填充
+     * @see com.xhj.loadbalancer.ribbon.RibbonClientConfigurationRegistrar
+     */
     private String name;
-    // 子容器加载的配置类列表（如 @Configuration 类），定义该容器内需注册的 Bean
+
+    /**
+     * 子容器加载的配置类列表（如 @Configuration 类），定义该容器内需注册的 Bean
+     * TODO:该成员变量由RibbonClientConfigurationRegistrar处理后进行填充
+     * @see com.xhj.loadbalancer.ribbon.RibbonClientConfigurationRegistrar
+     */
     private Class<?>[] configuration;
 
     public RibbonClientSpecification() {
@@ -28,6 +37,7 @@ public class RibbonClientSpecification implements NamedContextFactory.Specificat
         this.configuration = configuration;
     }
 
+    @Override
     public String getName() {
         return name;
     }
@@ -36,6 +46,7 @@ public class RibbonClientSpecification implements NamedContextFactory.Specificat
         this.name = name;
     }
 
+    @Override
     public Class<?>[] getConfiguration() {
         return configuration;
     }

@@ -8,6 +8,8 @@ spring:
         service: ${spring.application.name}
 
 
-# 随机端口
 server:
+#  # 随机端口
   port: ${random.int[10000,20000]}
+  # 固定端口
+#  port: 8080

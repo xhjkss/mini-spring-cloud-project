@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.xhj.openfeign.config.FeignClientAutoConfiguration

@@ -20,9 +20,9 @@ import java.net.URISyntaxException;
  */
 public class RibbonLoadBalancerClient implements LoadBalancerClient {
 
-    private SpringClientFactory clientFactory;
+    private RibbonClientFactory clientFactory;
 
-    public RibbonLoadBalancerClient(SpringClientFactory clientFactory) {
+    public RibbonLoadBalancerClient(RibbonClientFactory clientFactory) {
         this.clientFactory = clientFactory;
     }
 
@@ -48,11 +48,14 @@ public class RibbonLoadBalancerClient implements LoadBalancerClient {
     @Override
     public <T> ServiceInstance choose(String serviceId, Request<T> request) {
         ILoadBalancer loadBalancer = clientFactory.getInstance(serviceId, ILoadBalancer.class);
+        // TODO:此处使用key=default，表示使用默认的负载均衡策略
+        // TODO:
+        //  疑问：这里是如何获取远端服务实例列表的？
+        //  原因：因为CustomRibbonClientConfiguration配置类中创建了自定义的ServerList类，能够从注册中心获取远端服务实例列表
         Server server = loadBalancer.chooseServer("default");
         if (server != null) {
             return new com.xhj.client.ServiceInstance(serviceId, server.getHost(), server.getPort());
         }
-
         return null;
     }
 

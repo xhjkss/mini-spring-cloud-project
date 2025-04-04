@@ -20,11 +20,11 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
  *                          支持运行时动态添加或更新 Specification，适应服务动态扩缩容需求
  *
  */
-public class SpringClientFactory extends NamedContextFactory<RibbonClientSpecification> {
+public class RibbonClientFactory extends NamedContextFactory<RibbonClientSpecification> {
 
     private static final String NAMESPACE = "ribbon";
 
-    public SpringClientFactory() {
+    public RibbonClientFactory() {
         // TODO:这里需要设置默认配置类RibbonClientConfiguration.class,创建对应上下文存储对应的bean
         super(RibbonClientConfiguration.class, NAMESPACE, "ribbon.client.name");
     }

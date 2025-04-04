@@ -2,6 +2,7 @@ package com.xhj.consumer;
 
 import com.xhj.client.discovery.ServiceDiscoveryClient;
 import com.xhj.client.discovery.ServiceDiscoveryProperties;
+import com.xhj.openfeign.EnableFeignClient;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.SpringApplication;
@@ -25,7 +26,7 @@ import java.util.List;
  * @author XJks
  * @description 普通的Web应用程序，充当服务消费者
  */
-@RestController
+@EnableFeignClient
 @SpringBootApplication
 public class ConsumerApplication {
 
@@ -63,6 +64,9 @@ public class ConsumerApplication {
         @Autowired
         private RestTemplate loadBalancedRestTemplate;
 
+        @Autowired
+        private EchoService echoService;
+
         private RestTemplate restTemplate = new RestTemplate();
 
         @GetMapping("/hello")
@@ -94,6 +98,11 @@ public class ConsumerApplication {
         public String foo() {
             // TODO:这里之间使用服务名称进行调用,详解见文档
             return loadBalancedRestTemplate.postForObject("http://provider-application/echo", null, String.class);
+        }
+
+        @GetMapping("/bar")
+        public String bar() {
+            return echoService.echo();
         }
     }
 }

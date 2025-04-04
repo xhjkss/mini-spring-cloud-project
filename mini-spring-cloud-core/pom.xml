@@ -24,5 +24,6 @@
     <modules>
         <module>mini-spring-cloud-client</module>
         <module>mini-spring-cloud-loadbalancer</module>
+        <module>mini-spring-cloud-openfeign</module>
     </modules>
 </project>
