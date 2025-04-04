@@ -20,6 +20,7 @@
         <spring.cloud.version>2021.0.1</spring.cloud.version>
         <fastjson.version>1.2.79</fastjson.version>
         <hutool.version>5.7.21</hutool.version>
+        <ribbon.version>2.3.0</ribbon.version>
     </properties>
 
     <dependencyManagement>
@@ -41,12 +42,6 @@
             </dependency>
 
             <dependency>
-                <groupId>com.github</groupId>
-                <artifactId>mini-spring-cloud-tutu-discovery</artifactId>
-                <version>1.0.0-SNAPSHOT</version>
-            </dependency>
-
-            <dependency>
                 <groupId>com.alibaba</groupId>
                 <artifactId>fastjson</artifactId>
                 <version>${fastjson.version}</version>
@@ -57,11 +52,30 @@
                 <artifactId>hutool-all</artifactId>
                 <version>${hutool.version}</version>
             </dependency>
+
+
+            <dependency>
+                <groupId>com.netflix.ribbon</groupId>
+                <artifactId>ribbon</artifactId>
+                <version>${ribbon.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.netflix.ribbon</groupId>
+                <artifactId>ribbon-loadbalancer</artifactId>
+                <version>${ribbon.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.netflix.ribbon</groupId>
+                <artifactId>ribbon-core</artifactId>
+                <version>${ribbon.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
     <modules>
+        <module>mini-spring-cloud-core</module>
         <module>mini-spring-cloud-examples</module>
-        <module>mini-spring-cloud-client</module>
     </modules>
 </project>

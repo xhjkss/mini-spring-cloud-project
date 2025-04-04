@@ -7,12 +7,12 @@
         <groupId>com.xhj</groupId>
         <artifactId>mini-spring-cloud-examples</artifactId>
         <version>1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
     <groupId>com.xhj</groupId>
     <artifactId>mini-spring-cloud-consumer</artifactId>
     <version>1.0-SNAPSHOT</version>
-
 
     <dependencies>
         <dependency>
@@ -24,6 +24,12 @@
             <groupId>com.xhj</groupId>
             <artifactId>mini-spring-cloud-client</artifactId>
             <version>1.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.xhj</groupId>
+            <artifactId>mini-spring-cloud-loadbalancer</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
         </dependency>
     </dependencies>
 

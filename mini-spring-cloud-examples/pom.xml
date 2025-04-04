@@ -8,6 +8,7 @@
         <groupId>com.xhj</groupId>
         <artifactId>mini-spring-cloud-project</artifactId>
         <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
     <groupId>com.xhj</groupId>
@@ -24,7 +25,7 @@
     <modules>
         <module>mini-spring-cloud-serviceregistry</module>
         <module>mini-spring-cloud-webserver</module>
+        <module>mini-spring-cloud-provider</module>
+        <module>mini-spring-cloud-consumer</module>
     </modules>
-
-
 </project>

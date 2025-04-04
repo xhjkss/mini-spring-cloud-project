@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.xhj.loadbalancer.ribbon.config.RibbonClientAutoConfiguration,\
+  com.xhj.loadbalancer.ribbon.config.CustomRibbonClientAutoConfiguration
