@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: consumer-application
+  cloud:
+    xhj:
+      discovery:
+        server-addr: localhost:8848
+        service: ${spring.application.name}
+
+
+# 随机端口
+server:
+  port: ${random.int[10000,20000]}

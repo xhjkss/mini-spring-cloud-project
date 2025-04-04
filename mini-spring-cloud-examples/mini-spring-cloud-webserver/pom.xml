@@ -9,8 +9,9 @@
         <version>1.0-SNAPSHOT</version>
     </parent>
 
+    <groupId>com.xhj</groupId>
     <artifactId>mini-spring-cloud-webserver</artifactId>
-
+    <version>1.0-SNAPSHOT</version>
 
     <dependencies>
         <dependency>

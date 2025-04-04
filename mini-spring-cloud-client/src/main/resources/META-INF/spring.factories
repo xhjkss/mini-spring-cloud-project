@@ -1,2 +1,3 @@
 org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
-  com.xhj.client.serviceregistry.ServiceRegistryAutoConfiguration
+  com.xhj.client.serviceregistry.ServiceRegistryAutoConfiguration,\
+  com.xhj.client.discovery.ServiceDiscoveryAutoConfiguration

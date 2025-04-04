@@ -25,7 +25,7 @@ public class ServiceRegistry implements org.springframework.cloud.client.service
     }
 
     /**
-     * 注册服务实例
+     * 本地服务client向远程注册中心注册服务实例
      *
      * @param registration
      */
@@ -48,7 +48,7 @@ public class ServiceRegistry implements org.springframework.cloud.client.service
     }
 
     /**
-     * 注销服务实例
+     * 本地服务client向远程注册中心注销服务实例
      *
      * @param registration
      */
